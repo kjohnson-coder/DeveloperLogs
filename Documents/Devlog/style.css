@@ -1,0 +1,103 @@
+*{
+    margin: 0; 
+  padding: 0; 
+  box-sizing:border-box; 
+} 
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6; 
+    color:gray; 
+    background-color:black;  
+}
+.hero{
+    background-color:cornsilk;
+    color:black; 
+    text-align:center; 
+    padding: 2rem; 
+    font-size:2.5em; 
+    font-weight: bold; 
+} 
+.navbar{
+    text-align:space-around;
+    background-color:black;
+    padding:1rem;  
+}
+.navbar ul{
+    list-style:none;
+    display:flex; 
+    justify-content:center; 
+    gap:2rem; 
+}
+.navbar a{color:white; 
+    text-decoration: none;
+    padding:0.5rem 1rem;
+    border-radius: 4px; 
+    transition: background-color 0.9s;
+
+}
+.navbar a:hover{
+    background-color:aqua;
+
+}
+.container{
+    display:flex; 
+    max-width: 1200px;
+    margin:2rem auto;
+    background-color:black; 
+    border-radius:8px;  
+    box-shadow: 0 2px 10pxrgb(0,0);
+    overflow: hidden; 
+
+}
+.main-content{
+    flex:1; 
+    padding: 2rem; 
+} 
+
+.sidebar{
+    background-color:antiquewhite; 
+    padding: 2rem; 
+    width:300px; 
+    min-height:400px; 
+}
+
+
+.profile-img{
+    width:150px; 
+    height:150px; 
+    border-radius: 50%; 
+    object-fit: cover; 
+    display: block; 
+    margin: 0 auto 1.5rem auto; 
+    border: 3px solid; 
+}
+.sidebar h2 { 
+    color: black; 
+    margin-bottom: 1rem; 
+    font-size: 1.5rem; 
+}
+.main-content h2{
+    color:blanchedalmond;
+    margin-bottom:1.8rem; 
+    font-size:1.8rem; 
+    border-bottom: 2px solid ; 
+    padding-bottom:0.5rem; 
+
+}
+.button:hover{
+        border: 30px; 
+        color: black; 
+        text-align:center; 
+        font-size: 18px; 
+        margin: 6px,2px; 
+        font-family:sans-serif; 
+        padding: 18 px 28px; 
+        border-radius: 10%; 
+        background-color: yellow;
+         
+
+}
+
+
+
+
